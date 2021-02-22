@@ -1,8 +1,10 @@
 Welcome to the Dynamic Universal Client wiki!
 
-If you ever wanted to truly understand, manage, and control your CORBA infrastructure, then this is the application for you!
+If you ever wanted to truly understand, manage, and control your CORBA infrastructure, then this is the application for you!  
 
 It is the SoapUI equivalent for CORBA.  Using the application, you'll be able to acquire CORBA objects, invoke requests against them, visualize return values, and a whole lot more!
+
+Here's a [simple video of the Dynamic Universal Client in action](https://youtu.be/EXURgWWZqgc)!
 
 This project has been divided into several applications:
 * **DynamicUniversalClient (DUC)** - This application is a UI that provides the ability to acquire CORBA objects, inspect them, invoke requests against them, visualize return values, and a whole lot more!
@@ -10,5 +12,3 @@ This project has been divided into several applications:
 * **InterfaceRepositoryToCIM** - This application is used to transfer the contents of an Interface Repository into a CIM. An alternative approach to populating the CIM would be to build an IDL parser.
 * **ObjectWrapper (OW)** - This application allows any CORBA object encountered to be decorated with another CORBA object. The decorator intercepts all incoming requests to the CORBA object so that it can be analyzed.
 * **ObjectWrapperDataAndStatisticsGatherer (OWDSG)** - This application collects data and generate statistics for wrapped CORBA objects.
-
-Here's a [simple video of the Dynamic Universal Client in action](https://youtu.be/EXURgWWZqgc)!
